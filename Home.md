@@ -6,11 +6,12 @@ These files are the reviewed source for the
 inside the repository, keeping documentation available alongside the code.
 
 - [Installation](Installation): Windows, Linux, macOS, CPU and NVIDIA setup.
+- [Windows GUI](Windows-GUI): download, file selection, background jobs and portable build.
 - [Usage](Usage): languages, audio tracks, seasons, caches, MKV output.
 - [Reports and accuracy](Reports-and-accuracy): what to review and known limits.
 - [Troubleshooting](Troubleshooting): dependencies, models, and timing problems.
 - [Architecture](Architecture): recognition and alignment pipeline.
 - [Development](Development): tests, packaging, and the reproducible demo.
 
-This is a command-line tool. There is no desktop GUI or standalone Windows
-executable in this release.
+Release 0.2.0 includes a portable Windows x64 app. The CLI remains available for
+Windows, Linux and macOS, including batch processing.
